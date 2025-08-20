@@ -1,0 +1,14 @@
+name: youtube-summarizer
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - youtube-transcript-api
+      - openai
+      - python-dotenv
+      - requests
+      - ipython
+      - jupyterlab
